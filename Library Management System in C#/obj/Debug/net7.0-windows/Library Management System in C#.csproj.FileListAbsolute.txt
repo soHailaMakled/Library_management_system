@@ -1,0 +1,44 @@
+D:\c#\Library Management System in C#\Library Management System in C#\bin\Debug\net7.0-windows\Library Management System in C#.exe
+D:\c#\Library Management System in C#\Library Management System in C#\bin\Debug\net7.0-windows\Library Management System in C#.deps.json
+D:\c#\Library Management System in C#\Library Management System in C#\bin\Debug\net7.0-windows\Library Management System in C#.runtimeconfig.json
+D:\c#\Library Management System in C#\Library Management System in C#\bin\Debug\net7.0-windows\Library Management System in C#.dll
+D:\c#\Library Management System in C#\Library Management System in C#\bin\Debug\net7.0-windows\Library Management System in C#.pdb
+D:\c#\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\Library Management System in C#.csproj.AssemblyReference.cache
+D:\c#\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\Library_Management_System_in_C_.Form1.resources
+D:\c#\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\Library_Management_System_in_C_.Properties.Resources.resources
+D:\c#\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\Library Management System in C#.csproj.GenerateResource.cache
+D:\c#\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\Library Management System in C#.GeneratedMSBuildEditorConfig.editorconfig
+D:\c#\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\Library Management System in C#.AssemblyInfoInputs.cache
+D:\c#\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\Library Management System in C#.AssemblyInfo.cs
+D:\c#\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\Library Management System in C#.csproj.CoreCompileInputs.cache
+D:\c#\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\Library Management System in C#.dll
+D:\c#\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\refint\Library Management System in C#.dll
+D:\c#\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\Library Management System in C#.pdb
+D:\c#\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\Library Management System in C#.genruntimeconfig.cache
+D:\c#\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\ref\Library Management System in C#.dll
+C:\Users\Admin\Desktop\Library Management System in C#\Library Management System in C#\bin\Debug\net7.0-windows\Library Management System in C#.exe
+C:\Users\Admin\Desktop\Library Management System in C#\Library Management System in C#\bin\Debug\net7.0-windows\Library Management System in C#.deps.json
+C:\Users\Admin\Desktop\Library Management System in C#\Library Management System in C#\bin\Debug\net7.0-windows\Library Management System in C#.runtimeconfig.json
+C:\Users\Admin\Desktop\Library Management System in C#\Library Management System in C#\bin\Debug\net7.0-windows\Library Management System in C#.dll
+C:\Users\Admin\Desktop\Library Management System in C#\Library Management System in C#\bin\Debug\net7.0-windows\Library Management System in C#.pdb
+C:\Users\Admin\Desktop\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\Library Management System in C#.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\Library_Management_System_in_C_.Form1.resources
+C:\Users\Admin\Desktop\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\Library_Management_System_in_C_.Properties.Resources.resources
+C:\Users\Admin\Desktop\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\Library Management System in C#.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\Library Management System in C#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\Library Management System in C#.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\Library Management System in C#.AssemblyInfo.cs
+C:\Users\Admin\Desktop\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\Library Management System in C#.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\Library Management System in C#.dll
+C:\Users\Admin\Desktop\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\refint\Library Management System in C#.dll
+C:\Users\Admin\Desktop\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\Library Management System in C#.pdb
+C:\Users\Admin\Desktop\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\Library Management System in C#.genruntimeconfig.cache
+C:\Users\Admin\Desktop\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\ref\Library Management System in C#.dll
+C:\Users\Admin\Desktop\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\Library_Management_System_in_C_.Form2.resources
+C:\Users\Admin\Desktop\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\Library_Management_System_in_C_.Addbook.resources
+C:\Users\Admin\Desktop\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\Library_Management_System_in_C_.Form3.resources
+C:\Users\Admin\Desktop\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\Library_Management_System_in_C_.AddStudent.resources
+C:\Users\Admin\Desktop\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\Library_Management_System_in_C_.ViewStudent.resources
+C:\Users\Admin\Desktop\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\Library_Management_System_in_C_.issueBook.resources
+C:\Users\Admin\Desktop\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\Library_Management_System_in_C_.ReturnBook.resources
+C:\Users\Admin\Desktop\Library Management System in C#\Library Management System in C#\obj\Debug\net7.0-windows\Library_Management_System_in_C_.Completedbook.resources
